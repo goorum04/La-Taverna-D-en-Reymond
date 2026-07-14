@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacte i horaris — La Taverna d'en Reymond, Andorra la Vella | Tel. 820 828</title>
+<meta name="description" content="Passatge Isabel Sandy, Cap del Carrer 1, AD500 Andorra la Vella. Obert de dilluns a dissabte. Tel. 820 828. Mapa i horaris de La Taverna d'en Reymond.">
+<link rel="icon" href="images/logo-round.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><img src="images/logo-round.png" alt="Logo La Taverna d'en Reymond"><span>La Taverna d'en Reymond</span></a>
+    <button class="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html" data-i18n="nav.inici">Inici</a>
+      <a href="carta.html" data-i18n="nav.carta">Carta</a>
+      <a href="sobre-nosaltres.html" data-i18n="nav.sobre">Sobre nosaltres</a>
+      <a href="contacte.html" class="active" data-i18n="nav.contacte">Contacte</a>
+      <button class="lang-btn" aria-label="Canviar idioma">ES</button>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero grain" style="min-height:340px;">
+  <div class="bg" style="background-image:url('images/tapes-cervesa.jpg');background-position:center 35%;"></div>
+  <div class="veil"></div>
+  <div class="content">
+    <p class="kicker" data-i18n="page.kicker">Visita'ns</p>
+    <h1 data-i18n="page.title">Contacte i horaris</h1>
+  </div>
+</section>
+
+<!-- CONTACT GRID -->
+<section class="contact-grid">
+  <div class="reveal">
+    <div class="contact-block">
+      <p class="label" data-i18n="page.addressLabel">Adreça</p>
+      <p>Passatge Isabel Sandy, Cap del Carrer, 1<br>AD500 Andorra la Vella</p>
+    </div>
+    <div class="contact-block">
+      <p class="label" data-i18n="page.phoneLabel">Telèfon</p>
+      <a href="tel:820828">820 828</a>
+    </div>
+    <div class="contact-block">
+      <p class="label" data-i18n="page.hoursLabel">Horari</p>
+      <div class="schedule" id="schedule"></div>
+    </div>
+    <div class="contact-block">
+      <p class="label" data-i18n="page.socialLabel">Xarxes</p>
+      <a href="https://www.instagram.com/tavernareymond.restaurant/" target="_blank" rel="noopener">Instagram &#8599;</a>
+    </div>
+  </div>
+  <div class="map-frame reveal d1">
+    <iframe src="https://www.google.com/maps?q=La+Taverna+d'en+Reymond,+Passatge+Isabel+Sandy,+Andorra+la+Vella&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Mapa"></iframe>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <p class="kick reveal" data-i18n="cta.kicker">Sense reserva, sense presses</p>
+  <h2 class="reveal" data-i18n="cta.title">Vine a fer el vermut</h2>
+  <a href="tel:820828" class="btn btn-gold reveal" data-i18n="cta.button">Truca al 820 828</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand"><img src="images/logo-round.png" alt="Logo"><p>La Taverna d'en Reymond</p></div>
+      <p class="tagline" data-i18n="footer.tagline">Bar de tapes i vins al casc antic d'Andorra la Vella.</p>
+    </div>
+    <div>
+      <p class="footer-label" data-i18n="footer.contactLabel">Contacte</p>
+      <p style="font-size:14px;line-height:1.8;margin:0;">Passatge Isabel Sandy, Cap del Carrer, 1<br>AD500 Andorra la Vella</p>
+      <a href="tel:820828" style="display:block;font-size:14px;margin-top:8px;">820 828</a>
+    </div>
+    <div>
+      <p class="footer-label" data-i18n="footer.followLabel">Segueix-nos</p>
+      <a href="https://www.instagram.com/tavernareymond.restaurant/" target="_blank" rel="noopener" style="display:block;font-size:14px;">Instagram</a>
+    </div>
+  </div>
+  <p class="footer-note">&copy; 2026 La Taverna d'en Reymond</p>
+</footer>
+
+<script>
+window.I18N = {
+  ca: {
+    nav: { inici: 'Inici', carta: 'Carta', sobre: 'Sobre nosaltres', contacte: 'Contacte' },
+    page: { kicker: "Visita'ns", title: 'Contacte i horaris', addressLabel: 'Adreça', phoneLabel: 'Telèfon', hoursLabel: 'Horari', socialLabel: 'Xarxes' },
+    cta: { kicker: 'Sense reserva, sense presses', title: 'Vine a fer el vermut', button: 'Truca al 820 828' },
+    footer: { tagline: "Bar de tapes i vins al casc antic d'Andorra la Vella.", contactLabel: 'Contacte', followLabel: 'Segueix-nos' }
+  },
+  es: {
+    nav: { inici: 'Inicio', carta: 'Carta', sobre: 'Nosotros', contacte: 'Contacto' },
+    page: { kicker: 'Visítanos', title: 'Contacto y horarios', addressLabel: 'Dirección', phoneLabel: 'Teléfono', hoursLabel: 'Horario', socialLabel: 'Redes' },
+    cta: { kicker: 'Sin reserva, sin prisas', title: 'Ven a tomar el vermut', button: 'Llama al 820 828' },
+    footer: { tagline: 'Bar de tapas y vinos en el casco antiguo de Andorra la Vella.', contactLabel: 'Contacto', followLabel: 'Síguenos' }
+  }
+};
+
+window.onLangChange = function (lang) {
+  var daysCa = ['Dilluns','Dimarts','Dimecres','Dijous','Divendres','Dissabte','Diumenge'];
+  var daysEs = ['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
+  var hours = ['17:00–0:00','13:00–0:00','13:00–0:00','13:00–0:00','13:00–1:00','13:00–1:00', lang === 'ca' ? 'Tancat' : 'Cerrado'];
+  var names = lang === 'ca' ? daysCa : daysEs;
+  var today = (new Date().getDay() + 6) % 7; /* 0 = Monday */
+  var el = document.getElementById('schedule');
+  if (!el) return;
+  el.innerHTML = names.map(function (day, i) {
+    var cls = 'row' + (i === today ? ' today' : '');
+    var val = i === 6 ? '<span class="closed">' + hours[i] + '</span>' : hours[i];
+    return '<div class="' + cls + '"><span>' + day + '</span><span>' + val + '</span></div>';
+  }).join('');
+};
+</script>
+</body>
+</html>

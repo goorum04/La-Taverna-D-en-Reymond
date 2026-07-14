@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carta — La Taverna d'en Reymond | Tapes, croquetes i vins a Andorra la Vella</title>
+<meta name="description" content="Carta de La Taverna d'en Reymond: tapes per compartir, 13 croquetes artesanes a 2 €, vermut de la casa, 25 cerveses i carta de vins. Andorra la Vella, casc antic.">
+<link rel="icon" href="images/logo-round.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><img src="images/logo-round.png" alt="Logo La Taverna d'en Reymond"><span>La Taverna d'en Reymond</span></a>
+    <button class="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html" data-i18n="nav.inici">Inici</a>
+      <a href="carta.html" class="active" data-i18n="nav.carta">Carta</a>
+      <a href="sobre-nosaltres.html" data-i18n="nav.sobre">Sobre nosaltres</a>
+      <a href="contacte.html" data-i18n="nav.contacte">Contacte</a>
+      <button class="lang-btn" aria-label="Canviar idioma">ES</button>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero grain">
+  <div class="bg" style="background-image:url('images/band-tapes.jpg');"></div>
+  <div class="veil"></div>
+  <div class="content">
+    <p class="kicker" data-i18n="page.kicker">La carta</p>
+    <h1 data-i18n="page.title">Tapes, croquetes i vins</h1>
+    <p class="sub" data-i18n="page.subtitle">Cuina per compartir, amb el vermut de la casa i el seu aperitiu de cortesia.</p>
+  </div>
+</section>
+
+<div style="height:72px;"></div>
+
+<!-- FOOD CATEGORIES (rendered by JS) -->
+<section class="menu-section" id="food-cats"></section>
+
+<!-- CROQUETES -->
+<section class="croq-panel">
+  <div class="croq-inner reveal">
+    <div class="croq-head">
+      <h2 data-i18n="croquetes.title">Les nostres croquetes</h2>
+      <p data-i18n="croquetes.note">artesanes, per unitat</p>
+    </div>
+    <div class="croq-grid" id="croq-grid"></div>
+  </div>
+</section>
+
+<!-- POSTRES -->
+<section class="menu-section" style="padding-top:72px;" id="postres-section"></section>
+
+<!-- CERVESES + VINS -->
+<section class="menu-section" style="padding-bottom:110px;">
+  <div style="display:grid;grid-template-columns:3fr 2fr;gap:60px;align-items:start;" class="beer-wine-grid">
+    <div id="cerveses-section"></div>
+    <div>
+      <div class="wine-card reveal">
+        <img src="images/vermut.jpg" alt="Vermut de la casa" style="width:100%;height:230px;object-fit:cover;border-radius:5px;margin-bottom:26px;" loading="lazy" onerror="this.style.display='none'">
+        <h3 data-i18n="vins.title">Carta de vins</h3>
+        <p data-i18n="vins.body">Molta varietat de vins per copes i ampolles. Demana la carta al local i deixa't recomanar.</p>
+        <a href="contacte.html" class="btn btn-gold" data-i18n="vins.cta">Com arribar-hi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+@media (max-width: 1020px) { .beer-wine-grid { grid-template-columns: 1fr !important; } .wine-card { position: static !important; } }
+</style>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand"><img src="images/logo-round.png" alt="Logo"><p>La Taverna d'en Reymond</p></div>
+      <p class="tagline" data-i18n="footer.tagline">Bar de tapes i vins al casc antic d'Andorra la Vella.</p>
+    </div>
+    <div>
+      <p class="footer-label" data-i18n="footer.contactLabel">Contacte</p>
+      <p style="font-size:14px;line-height:1.8;margin:0;">Passatge Isabel Sandy, Cap del Carrer, 1<br>AD500 Andorra la Vella</p>
+      <a href="tel:820828" style="display:block;font-size:14px;margin-top:8px;">820 828</a>
+    </div>
+    <div>
+      <p class="footer-label" data-i18n="footer.followLabel">Segueix-nos</p>
+      <a href="https://www.instagram.com/tavernareymond.restaurant/" target="_blank" rel="noopener" style="display:block;font-size:14px;">Instagram</a>
+    </div>
+  </div>
+  <p class="footer-note">&copy; 2026 La Taverna d'en Reymond</p>
+</footer>
+
+<script>
+window.I18N = {
+  ca: {
+    nav: { inici: 'Inici', carta: 'Carta', sobre: 'Sobre nosaltres', contacte: 'Contacte' },
+    page: { kicker: 'La carta', title: 'Tapes, croquetes i vins', subtitle: 'Cuina per compartir, amb el vermut de la casa i el seu aperitiu de cortesia.' },
+    croquetes: { title: 'Les nostres croquetes', note: 'artesanes, per unitat' },
+    vins: { title: 'Carta de vins', body: "Molta varietat de vins per copes i ampolles. Demana la carta al local i deixa't recomanar.", cta: 'Com arribar-hi' },
+    footer: { tagline: "Bar de tapes i vins al casc antic d'Andorra la Vella.", contactLabel: 'Contacte', followLabel: 'Segueix-nos' }
+  },
+  es: {
+    nav: { inici: 'Inicio', carta: 'Carta', sobre: 'Nosotros', contacte: 'Contacto' },
+    page: { kicker: 'La carta', title: 'Tapas, croquetas y vinos', subtitle: 'Cocina para compartir, con el vermut de la casa y su aperitivo de cortesía.' },
+    croquetes: { title: 'Nuestras croquetas', note: 'artesanas, por unidad' },
+    vins: { title: 'Carta de vinos', body: 'Mucha variedad de vinos por copas y botellas. Pide la carta en el local y déjate recomendar.', cta: 'Cómo llegar' },
+    footer: { tagline: 'Bar de tapas y vinos en el casco antiguo de Andorra la Vella.', contactLabel: 'Contacto', followLabel: 'Síguenos' }
+  }
+};
+
+/* [name CA, name ES, price] */
+var MENU = {
+  amanides: [
+    ['Ensaladilla russa','Ensaladilla rusa','10 €'],
+    ['Amanida de burrata','Ensalada de burrata','12,20 €'],
+    ['Amanida de formatge de cabra','Ensalada de queso de cabra','12 €']
+  ],
+  picar: [
+    ['Bunyols de bacallà','Buñuelos de bacalao','14,20 €'],
+    ['Seitons fregits','Boquerones fritos','12,50 €'],
+    ['Pop a la gallega','Pulpo a la gallega','19 €'],
+    ["Raves a l'andalusa",'Rabas a la andaluza','12,50 €'],
+    ['Truita de patates','Tortilla de patatas','6,50 €'],
+    ['Nachos (guacamole, chili amb carn, cheddar)','Nachos (guacamole, chili con carne, cheddar)','11 €'],
+    ['Llàgrimes de pollastre amb mel i mostassa','Lágrimas de pollo con miel y mostaza','11 €'],
+    ['Rostes ("torreznos" a l\'estil Reymond)','Torreznos al estilo Reymond','11 €'],
+    ["Xistorra d'Organyà",'Chistorra de Organyà','9,50 €'],
+    ['Pebrots de Padró','Pimientos de Padrón','7 €'],
+    ['Patates braves','Patatas bravas','7,50 €'],
+    ['Patates allioli','Patatas alioli','7,90 €'],
+    ['Albergínia amb mel','Berenjena con miel','7,50 €'],
+    ["Xipiró a l'andalusa",'Chipirón a la andaluza','12 €'],
+    ['Xanguet amb ous','Chanquetes con huevos','11 €'],
+    ['Aletes Kentucky','Alitas Kentucky','13 €'],
+    ['Fingers de pollastre','Fingers de pollo','19 €'],
+    ['Bomba brava','Bomba brava','2,50 €/u'],
+    ['Matrimoni (anxoves i seitons en vinagre)','Matrimonio (anchoas y boquerones en vinagre)','13,50 €'],
+    ["Taula d'embotits",'Tabla de embutidos','20 €'],
+    ['Taula de pernil ibèric i formatge manxec','Tabla de jamón ibérico y queso manchego','19 €']
+  ],
+  tapesFredes: [
+    ['Embotits','Embutidos','20 €'],
+    ['Formatges','Quesos','19 €'],
+    ['Pernil i formatge','Jamón y queso','22 €']
+  ],
+  rematar: [
+    ['Orella de porc','Oreja de cerdo','10 €'],
+    ['Callos de corder','Callos de cordero','12 €'],
+    ['Carxofes amb foie','Alcachofas con foie','13 €'],
+    ['Ous estrellats amb pernil o foie','Huevos estrellados con jamón o foie','11,50 €'],
+    ['Ous estrellats amb xistorra o gules','Huevos estrellados con chistorra o gulas','12,50 €'],
+    ['Presa ibèrica','Presa ibérica','20 €'],
+    ['Cansalada amb plàtan verd','Panceta con plátano verde','15 €']
+  ],
+  croquetes: [
+    ['Pernil ibèric','Jamón ibérico','2 €'],
+    ['Pollastre de pagès','Pollo de corral','2 €'],
+    ['Foie amb ceps','Foie con boletus','2 €'],
+    ['Sobrassada amb formatge maó','Sobrasada con queso mahón','2 €'],
+    ['Llagostins i rovellons','Langostinos y níscalos','2 €'],
+    ['Gamba de Palamós','Gamba de Palamós','2 €'],
+    ['Sépia i pebrot verd','Sepia y pimiento verde','2 €'],
+    ['Albergínia amb provolone','Berenjena con provolone','2 €'],
+    ['Espinacs amb formatge de cabra','Espinacas con queso de cabra','2,50 €'],
+    ['Rostit amb verdures','Asado con verduras','2 €'],
+    ['Brie amb tòfona','Brie con trufa','2 €'],
+    ['Xoriço, mel i camembert','Chorizo, miel y camembert','2 €'],
+    ['Botifarra negra','Morcilla','2 €']
+  ],
+  postres: [
+    ['Mel i mató','Miel y mató','5,80 €'],
+    ['Pastís de formatge','Tarta de queso','6 €'],
+    ['Coulant de xocolata','Coulant de chocolate','6 €'],
+    ['Pastís tatin','Tarta tatin','6,50 €'],
+    ['Sorbet de llimona','Sorbete de limón','4,50 €'],
+    ['Gelat (3 boles): vainilla, torró, xocolata o maduixa','Helado (3 bolas): vainilla, turrón, chocolate o fresa','3,50 €'],
+    ['Caixa de bombons','Caja de bombones','3,50 €'],
+    ['Trufes','Trufas','0,70 €/u']
+  ],
+  cerveses: [
+    ['Alhambra Reserva (canya / gerra)','Alhambra Reserva (caña / jarra)','2,50 / 5 €'],
+    ['Alhambra Radler (canya / gerra)','Alhambra Radler (caña / jarra)','2,50 / 3 €'],
+    ['Alhambra Vermella (canya / gerra)','Alhambra Roja (caña / jarra)','3 / 6 €'],
+    ['Alhambra Reserva 1925','Alhambra Reserva 1925','3,90 €'],
+    ['Alhambra Reserva Vermella','Alhambra Reserva Roja','3,90 €'],
+    ['Alhambra Citra IPA','Alhambra Citra IPA','5,80 €'],
+    ['Estrella Galicia Especial','Estrella Galicia Especial','2,80 €'],
+    ['Estrella Galicia Sense Gluten','Estrella Galicia Sin Gluten','2,60 €'],
+    ['Estrella Galicia 0,0 Rossa','Estrella Galicia 0,0 Rubia','2,50 €'],
+    ['Estrella Galicia 0,0 Torrada','Estrella Galicia 0,0 Tostada','2,50 €'],
+    ['Estrella Galicia 1906 Reserva','Estrella Galicia 1906 Reserva','3,70 €'],
+    ['Estrella Galicia 1906 Red Vintage','Estrella Galicia 1906 Red Vintage','3,80 €'],
+    ['El Águila Sense Filtrar','El Águila Sin Filtrar','3 €'],
+    ['Desperados Original','Desperados Original','3 €'],
+    ['Corona','Corona','3,30 €'],
+    ['Boris Blonde AND','Boris Blonde AND','5,30 €'],
+    ['Boris Brunet AND','Boris Brunet AND','5,30 €'],
+    ['Stella Artois','Stella Artois','3,10 €'],
+    ['Budweiser','Budweiser','3,10 €'],
+    ['Founders All Day IPA','Founders All Day IPA','5,60 €'],
+    ['Franziskaner Weissbier','Franziskaner Weissbier','4,40 €'],
+    ['Paulaner Weissbier','Paulaner Weissbier','6,20 €'],
+    ['Leffe Blonde','Leffe Blonde','4 €'],
+    ['Leffe Triple','Leffe Triple','4 €'],
+    ['Leffe Brunet','Leffe Brunet','4 €']
+  ]
+};
+
+function menuItems(rows, i) {
+  return rows.map(function (r) {
+    return '<div class="menu-item"><p class="name">' + r[i] + '</p><div class="dots"></div><p class="price">' + r[2] + '</p></div>';
+  }).join('');
+}
+
+function catBlock(title, note, rows, i) {
+  return '<div class="menu-cat reveal">' +
+    '<div class="menu-cat-head"><span class="glyph">&#10022;</span><h2>' + title + '</h2><div class="rule"></div>' +
+    (note ? '<p class="note">' + note + '</p>' : '') + '</div>' +
+    '<div class="menu-grid">' + menuItems(rows, i) + '</div></div>';
+}
+
+window.onLangChange = function (lang) {
+  var i = lang === 'ca' ? 0 : 1;
+  var cats = lang === 'ca'
+    ? [['Amanides','',MENU.amanides],['Per picar','',MENU.picar],['Tapes fredes','per compartir',MENU.tapesFredes],['Per rematar','els plats de la casa',MENU.rematar]]
+    : [['Ensaladas','',MENU.amanides],['Para picar','',MENU.picar],['Tapas frías','para compartir',MENU.tapesFredes],['Para rematar','los platos de la casa',MENU.rematar]];
+
+  document.getElementById('food-cats').innerHTML = cats.map(function (c) { return catBlock(c[0], c[1], c[2], i); }).join('');
+  document.getElementById('croq-grid').innerHTML = menuItems(MENU.croquetes, i);
+  document.getElementById('postres-section').innerHTML = catBlock(lang === 'ca' ? 'Postres' : 'Postres', '', MENU.postres, i);
+  document.getElementById('cerveses-section').innerHTML = catBlock(lang === 'ca' ? 'Cerveses' : 'Cervezas', '', MENU.cerveses, i);
+
+  /* re-arm reveal animations for freshly injected nodes */
+  document.querySelectorAll('#food-cats .reveal, #postres-section .reveal, #cerveses-section .reveal').forEach(function (el) {
+    el.classList.add('visible');
+  });
+};
+</script>
+</body>
+</html>

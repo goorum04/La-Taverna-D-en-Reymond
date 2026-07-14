@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre nosaltres — La Taverna d'en Reymond, casc antic d'Andorra la Vella</title>
+<meta name="description" content="Un lloc petit, diferent i especial al casc antic d'Andorra la Vella. Bar de tapes amb molta varietat de vins i cerveses, i el vermut de la casa amb aperitiu de cortesia.">
+<link rel="icon" href="images/logo-round.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><img src="images/logo-round.png" alt="Logo La Taverna d'en Reymond"><span>La Taverna d'en Reymond</span></a>
+    <button class="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html" data-i18n="nav.inici">Inici</a>
+      <a href="carta.html" data-i18n="nav.carta">Carta</a>
+      <a href="sobre-nosaltres.html" class="active" data-i18n="nav.sobre">Sobre nosaltres</a>
+      <a href="contacte.html" data-i18n="nav.contacte">Contacte</a>
+      <button class="lang-btn" aria-label="Canviar idioma">ES</button>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero grain" style="min-height:440px;">
+  <div class="bg" style="background-image:url('images/gulas.jpg');"></div>
+  <div class="veil"></div>
+  <div class="content">
+    <p class="kicker" data-i18n="page.kicker">Sobre nosaltres</p>
+    <h1 data-i18n="page.title">La nostra història</h1>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="prose">
+  <p class="pull reveal" data-i18n="page.quote">&ldquo;Bar restaurant de tapes i amb molta varietat de vins i cerveses. Pots acompanyar el vermut de la casa amb un petit aperitiu que oferim de part de la casa.&rdquo;</p>
+  <p class="reveal d1" data-i18n="page.body1">Som un local petit al bell mig del casc antic d'Andorra la Vella: un racó diferent i especial, on el tracte proper importa tant com allò que serveixes a taula.</p>
+  <p class="reveal d2" data-i18n="page.body2">Vine a prendre el vermut, quedar-te a picar alguna cosa o descobrir la nostra selecció de vins. T'hi esperem!</p>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-2">
+  <div class="ph reveal"><img src="images/bartender.jpg" alt="Darrere la barra" loading="lazy" style="object-position:center 30%;"></div>
+  <div class="ph reveal d1"><img src="images/tapes-cervesa.jpg" alt="Tapes i cervesa" loading="lazy"></div>
+  <div class="ph reveal d1"><img src="images/paella-xorico.jpg" alt="Paella amb xoriço" loading="lazy"></div>
+  <div class="ph reveal d2"><img src="images/about-interior.webp" alt="L'interior del local" loading="lazy"></div>
+</section>
+
+<!-- INSTAGRAM CTA -->
+<section class="cta-band">
+  <p class="kick reveal" data-i18n="follow.kicker">El dia a dia, a les xarxes</p>
+  <h2 class="reveal" data-i18n="follow.cta">Segueix el dia a dia del local</h2>
+  <a href="https://www.instagram.com/tavernareymond.restaurant/" target="_blank" rel="noopener" class="btn btn-gold">Instagram &#8599;</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand"><img src="images/logo-round.png" alt="Logo"><p>La Taverna d'en Reymond</p></div>
+      <p class="tagline" data-i18n="footer.tagline">Bar de tapes i vins al casc antic d'Andorra la Vella.</p>
+    </div>
+    <div>
+      <p class="footer-label" data-i18n="footer.contactLabel">Contacte</p>
+      <p style="font-size:14px;line-height:1.8;margin:0;">Passatge Isabel Sandy, Cap del Carrer, 1<br>AD500 Andorra la Vella</p>
+      <a href="tel:820828" style="display:block;font-size:14px;margin-top:8px;">820 828</a>
+    </div>
+    <div>
+      <p class="footer-label" data-i18n="footer.followLabel">Segueix-nos</p>
+      <a href="https://www.instagram.com/tavernareymond.restaurant/" target="_blank" rel="noopener" style="display:block;font-size:14px;">Instagram</a>
+    </div>
+  </div>
+  <p class="footer-note">&copy; 2026 La Taverna d'en Reymond</p>
+</footer>
+
+<script>
+window.I18N = {
+  ca: {
+    nav: { inici: 'Inici', carta: 'Carta', sobre: 'Sobre nosaltres', contacte: 'Contacte' },
+    page: {
+      kicker: 'Sobre nosaltres',
+      title: 'La nostra història',
+      quote: '&ldquo;Bar restaurant de tapes i amb molta varietat de vins i cerveses. Pots acompanyar el vermut de la casa amb un petit aperitiu que oferim de part de la casa.&rdquo;',
+      body1: "Som un local petit al bell mig del casc antic d'Andorra la Vella: un racó diferent i especial, on el tracte proper importa tant com allò que serveixes a taula.",
+      body2: "Vine a prendre el vermut, quedar-te a picar alguna cosa o descobrir la nostra selecció de vins. T'hi esperem!"
+    },
+    follow: { kicker: 'El dia a dia, a les xarxes', cta: 'Segueix el dia a dia del local' },
+    footer: { tagline: "Bar de tapes i vins al casc antic d'Andorra la Vella.", contactLabel: 'Contacte', followLabel: 'Segueix-nos' }
+  },
+  es: {
+    nav: { inici: 'Inicio', carta: 'Carta', sobre: 'Nosotros', contacte: 'Contacto' },
+    page: {
+      kicker: 'Nosotros',
+      title: 'Nuestra historia',
+      quote: '&ldquo;Bar restaurante de tapas y con mucha variedad de vinos y cervezas. Puedes acompañar el vermut de la casa con un pequeño aperitivo que ofrecemos de parte de la casa.&rdquo;',
+      body1: 'Somos un local pequeño en pleno casco antiguo de Andorra la Vella: un sitio diferente y especial, donde el trato cercano importa tanto como lo que servimos en la mesa.',
+      body2: '¡Ven a tomar el vermut, quedarte a picar algo o descubrir nuestra selección de vinos. Te esperamos!'
+    },
+    follow: { kicker: 'El día a día, en redes', cta: 'Sigue el día a día del local' },
+    footer: { tagline: 'Bar de tapas y vinos en el casco antiguo de Andorra la Vella.', contactLabel: 'Contacto', followLabel: 'Síguenos' }
+  }
+};
+</script>
+</body>
+</html>
